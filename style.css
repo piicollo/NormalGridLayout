@@ -1,0 +1,90 @@
+h1 {
+    color: tomato;
+    border: 1px solid green;
+    padding: 20px;
+    text-align: center;
+    text-decoration: underline;
+}
+
+:root {
+    --border: 1px solid black; 
+    --padding: 15px;
+    --textAlign: center;
+}
+.container {
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px 100px;
+    gap: 10px;
+    grid-template-areas: 
+    "navBar navBar navBar navBar"
+    "rightSideBar mainContent mainContent leftSideBar"
+    "content-5 mainContent mainContent content-6"
+    "content-5 content-7 content-7 content-7"
+    "footer footer footer leftFooter"
+
+    ;
+}
+
+.box {
+    border : var(--border);
+    /* padding: var(--padding); */
+    text-align: var(--textAlign);
+    line-height: 100px;
+    font-family: Impact;
+    border-radius: 10px;
+}
+
+.item-1 {
+    color:black;
+    background-color: #f35387;
+    grid-area: navBar;
+}
+
+.item-2 {
+    color: black;
+    background-color: #f04669;
+    grid-area: rightSideBar;
+}
+
+.item-3 {
+    color: black;
+    background-color: #ffd981;
+    grid-area: mainContent;
+}
+
+.item-4 {
+    color: black;
+    background-color: #f04669;
+    grid-area: leftSideBar;
+}
+
+.item-5 {
+    color: black;
+    background-color: #cd5c7c;
+    grid-area: content-5;
+}
+
+.item-6 {
+    color: black;
+    background-color: #8bc4d1;
+    grid-area: content-6;
+}
+
+.item-7 {
+    color: black;
+    background-color: #fa743f;
+    grid-area: content-7;
+}
+
+.item-8 {
+    color: black;
+    background-color: #4a46a2;
+    grid-area: footer;
+}
+
+.item-9 {
+    color: black;
+    background-color: #ffd981;
+    grid-area: leftFooter;
+}
